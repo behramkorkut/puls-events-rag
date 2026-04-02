@@ -1,0 +1,24 @@
+# Environnement virtuel
+venv/
+
+# Variables d'environnement
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Données volumineuses
+data/*.csv
+data/*.json
+data/*.pkl
+
+# Index FAISS (peut être reconstruit)
+data/faiss_index/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
